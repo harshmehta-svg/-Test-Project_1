@@ -1,0 +1,36 @@
+<div class="sidebar">
+  <button class="sidebar-button" (click)="onButtonClick('Button 1')">Button 1</button>
+  <button class="sidebar-button" (click)="onButtonClick('Button 2')">Button 2</button>
+  <button class="sidebar-button" (click)="onButtonClick('Button 3')">Button 3</button>
+</div>
+
+<style>
+  .sidebar {
+    width: 200px;
+    height: 100vh;
+    background-color: #f0f0f0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch; /* Ensure buttons stretch to fill the width */
+  }
+
+  .sidebar-button {
+    background-color: #4CAF50; /* Green */
+    border: none;
+    color: white;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin-bottom: 10px; /* Add spacing between buttons */
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s ease; /* Add a smooth transition effect */
+  }
+
+  .sidebar-button:hover {
+    background-color: #3e8e41; /* Darker green on hover */
+  }
+</style>
