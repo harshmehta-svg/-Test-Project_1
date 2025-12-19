@@ -1,0 +1,19 @@
+<div class="app-container">
+  <app-sidebar></app-sidebar>
+  <div class="content">
+    <router-outlet></router-outlet>
+  </div>
+</div>
+
+<style>
+  .app-container {
+    display: flex;
+    height: 100vh; /* Ensure full viewport height */
+  }
+
+  .content {
+    flex: 1; /* Take up remaining space */
+    padding: 20px;
+    overflow: auto; /* Allow scrolling if content overflows */
+  }
+</style>
