@@ -1,11 +1,15 @@
 import { Component, OnInit } from '@angular/core';
+import { Router } from '@angular/router';
 
 @Component({
   selector: 'app-sidebar',
   templateUrl: './sidebar.component.html',
-  styleUrls: ['./sidebar.component.css']
+  styleUrls: ['./sidebar.component.css'],
+  standalone: false
 })
 export class SidebarComponent implements OnInit {
+
+  constructor(private router: Router) {}
 
   buttons: { label: string, action: () => void }[] = [];
 
@@ -41,5 +45,17 @@ export class SidebarComponent implements OnInit {
 
   onClick(action: () => void): void {
     action();
+  }
+
+  onButtonClick(buttonName: string): void {
+    console.log(`${buttonName} clicked`);
+
+    if (buttonName === 'Button 1') {
+      this.router.navigate(['/home']);
+    } else if (buttonName === 'Button 2') {
+      this.router.navigate(['/about']);
+    } else if (buttonName === 'Button 3') {
+      this.router.navigate(['/contact']);
+    }
   }
 }

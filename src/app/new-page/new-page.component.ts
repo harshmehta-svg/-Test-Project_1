@@ -5,7 +5,8 @@ import { Subscription } from 'rxjs';
 @Component({
   selector: 'app-new-page',
   templateUrl: './new-page.component.html',
-  styleUrls: ['./new-page.component.css']
+  styleUrls: ['./new-page.component.css'],
+  standalone: false
 })
 export class NewPageComponent implements OnInit, OnDestroy {
 
