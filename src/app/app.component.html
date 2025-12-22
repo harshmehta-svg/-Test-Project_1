@@ -1,6 +1,34 @@
 <div class="app-container">
   <app-sidebar></app-sidebar>
   <div class="content">
+    <header>
+      <h1>Welcome to the Dashboard</h1>
+      <nav>
+        <ul>
+          <li><a routerLink="/">Home</a></li>
+          <li><a routerLink="/about">About</a></li>
+          <li><a routerLink="/contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section class="hero">
+        <h2>Explore Our Amazing Features</h2>
+        <p>Discover the power of our application and how it can help you achieve your goals.</p>
+        <button>Learn More</button>
+      </section>
+      <section class="features">
+        <h3>Key Features</h3>
+        <ul>
+          <li>Dashboard Overview</li>
+          <li>Real-time Analytics</li>
+          <li>User Management</li>
+        </ul>
+      </section>
+    </main>
+    <footer>
+      <p>&copy; 2024 My App. All rights reserved.</p>
+    </footer>
     <router-outlet></router-outlet>
   </div>
 </div>
@@ -15,5 +43,44 @@
     flex: 1; /* Take up remaining space */
     padding: 20px;
     overflow: auto; /* Allow scrolling if content overflows */
+  }
+
+  header {
+    background-color: #f0f0f0;
+    padding: 10px;
+    text-align: center;
+  }
+
+  nav ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  nav ul li {
+    display: inline;
+    margin: 0 10px;
+  }
+
+  main {
+    padding: 20px;
+  }
+
+  .hero {
+    background-color: #e0e0e0;
+    padding: 20px;
+    margin-bottom: 20px;
+  }
+
+  .features ul {
+    list-style: disc;
+    margin-left: 20px;
+  }
+
+  footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #f0f0f0;
+    position: sticky;
+    bottom: 0;
   }
 </style>
