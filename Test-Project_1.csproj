@@ -1,1 +1,1 @@
-Compare the XML structure of the new project file with the existing one, and manually transfer necessary configurations and references to the new file, ensuring all XML is properly formatted.
+Open the file in a text editor that can show invisible characters (like Notepad++) and remove any unnecessary characters at the start of the file.
