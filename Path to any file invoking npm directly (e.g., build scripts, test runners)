@@ -1,0 +1,1 @@
+Adjust any hard-coded paths or working directories in scripts that invoke npm to match the project's actual structure and ensure the npm executable is accessible.
