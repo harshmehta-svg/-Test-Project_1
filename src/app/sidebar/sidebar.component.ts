@@ -18,6 +18,7 @@ export class SidebarComponent implements OnInit {
   ngOnInit(): void {
     this.buttons = [
       { label: 'Dashboard', action: () => this.navigateToDashboard() },
+      { label: 'Contact', action: () => this.navigateToContact() },
       { label: 'About', action: () => this.openAboutPage() },
       { label: 'Logout', action: () => this.logout() }
     ];
@@ -25,6 +26,10 @@ export class SidebarComponent implements OnInit {
 
   navigateToDashboard(): void {
     this.router.navigate(['/dashboard']);
+  }
+
+  navigateToContact(): void {
+    this.router.navigate(['/contact']);
   }
 
   openAboutPage(): void {
