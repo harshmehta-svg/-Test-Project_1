@@ -1,0 +1,89 @@
+<div class="new-page-container">
+  <header class="new-page-header">
+    <h1>Welcome to the New Page!</h1>
+    <p>This page was opened by clicking Button 1 in the sidebar.</p>
+  </header>
+
+  <section class="new-page-content">
+    <article>
+      <h2>About this Page</h2>
+      <p>
+        This is a dynamically generated page within the Angular application.  It demonstrates navigation and component creation.
+      </p>
+      <p>
+        You can add more content and features to this page as needed.  Consider adding data binding, event handling, and other Angular features to make it more interactive.
+      </p>
+    </article>
+
+    <aside class="new-page-sidebar">
+      <h3>Additional Information</h3>
+      <ul>
+        <li>Link to <a href="#">Another Page</a></li>
+        <li>Important Notice: This is a sample page.</li>
+      </ul>
+    </aside>
+  </section>
+
+  <footer class="new-page-footer">
+    <p>&copy; 2024 My Angular Application</p>
+  </footer>
+</div>
+
+<style>
+  .new-page-container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+  }
+
+  .new-page-header {
+    background-color: #007bff;
+    color: white;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .new-page-content {
+    display: flex;
+    padding: 20px;
+    flex: 1; /* Allow content to grow and fill available space */
+  }
+
+  .new-page-content article {
+    flex: 3; /* Article takes up 3/4 of the content area */
+    padding-right: 20px;
+  }
+
+  .new-page-content aside {
+    flex: 1; /* Sidebar takes up 1/4 of the content area */
+    background-color: #eee;
+    padding: 10px;
+    border-left: 1px solid #ccc;
+  }
+
+  .new-page-footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+  }
+
+  /* Responsive design adjustments */
+  @media (max-width: 768px) {
+    .new-page-content {
+      flex-direction: column; /* Stack article and aside vertically on smaller screens */
+    }
+
+    .new-page-content article {
+      padding-right: 0;
+    }
+
+    .new-page-content aside {
+      border-left: none;
+      border-top: 1px solid #ccc;
+    }
+  }
+</style>
