@@ -1,1 +1,1 @@
-Compare the XML structure of the new project file with the existing one, and manually transfer necessary configurations and references to the new file, ensuring all XML is properly formatted.
+Open the project file in an IDE like Visual Studio, and use its XML formatting and validation tools to correct any errors.
