@@ -14,6 +14,7 @@ import { AboutComponent } from './about/about.component';
 import { ContactComponent } from './contact/contact.component';
 import { NewPageComponent } from './new-page/new-page.component';
 import { NotFoundComponent } from './not-found/not-found.component';
+import { ImageComponent } from './image/image.component';
 
 @NgModule({
   declarations: [
@@ -23,7 +24,8 @@ import { NotFoundComponent } from './not-found/not-found.component';
     AboutComponent,
     ContactComponent,
     NewPageComponent,
-    NotFoundComponent
+    NotFoundComponent,
+    ImageComponent
   ],
   imports: [
     BrowserModule,

@@ -1,1 +1,3 @@
-Re-create the .csproj file with the necessary XML structure for a .NET project, or restore from a known good backup.
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Existing project content here -->
+</Project>
