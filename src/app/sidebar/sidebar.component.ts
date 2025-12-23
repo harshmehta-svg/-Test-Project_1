@@ -9,8 +9,6 @@ import { Router } from '@angular/router';
 })
 export class SidebarComponent implements OnInit {
 
-  constructor(private router: Router) {}
-
   buttons: { label: string, action: () => void }[] = [];
 
   constructor(private router: Router) { }
@@ -19,7 +17,8 @@ export class SidebarComponent implements OnInit {
     this.buttons = [
       { label: 'Dashboard', action: () => this.navigateToDashboard() },
       { label: 'About', action: () => this.openAboutPage() },
-      { label: 'Logout', action: () => this.logout() }
+      { label: 'Logout', action: () => this.logout() },
+      { label: 'New Button', action: () => this.newButtonAction() }
     ];
   }
 
@@ -34,6 +33,10 @@ export class SidebarComponent implements OnInit {
   logout(): void {
     localStorage.removeItem('token');
     this.router.navigate(['/login']);
+  }
+
+  newButtonAction(): void {
+    this.router.navigate(['/new-page']);
   }
 
   onClick(action: () => void): void {
