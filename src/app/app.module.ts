@@ -40,7 +40,7 @@ const routes: Routes = [
     MatToolbarModule,
     MatIconModule,
     MatButtonModule,
-    RouterModule.forRoot(routes) // Add RouterModule to imports
+    RouterModule.forRoot(routes)
   ],
   providers: [],
   bootstrap: [AppComponent]

@@ -1,1 +1,1 @@
-Use a valid project file as a template, ensuring all necessary elements for the project type are included and correctly formatted.
+<TargetFramework>net8.0</TargetFramework>
