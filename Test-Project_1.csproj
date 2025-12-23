@@ -1,1 +1,1 @@
-Use a version control system or a backup to restore or compare the project file, or use Visual Studio to create a new project file and then migrate the necessary components over.
+Ensure all XML tags are properly closed, and there are no duplicate or mismatched tags. Use an XML validation tool if necessary.
