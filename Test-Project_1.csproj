@@ -1,1 +1,1 @@
-Compare the XML structure of the new project file with the existing one, and manually transfer necessary configurations and references to the new file, ensuring all XML is properly formatted.
+Re-create the .csproj file with the necessary XML structure for a .NET project, or restore from a known good backup.
