@@ -1,1 +1,1 @@
-Compare the XML structure of the new project file with the existing one, and manually transfer necessary configurations and references to the new file, ensuring all XML is properly formatted.
+Verify that the file starts with a correct XML declaration (e.g., <?xml version="1.0" encoding="utf-8"?>) followed by the <Project> root element.
