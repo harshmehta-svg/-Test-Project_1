@@ -1,1 +1,1 @@
-Ensure all XML tags are properly closed, and there are no duplicate or mismatched tags. Use an XML validation tool if necessary.
+Manually inspect the file for any syntax errors or unexpected characters, especially at the beginning of the file, and correct them.
