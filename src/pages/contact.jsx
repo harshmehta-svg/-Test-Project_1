@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
-import styles from '../styles/NewPage.module.css'; // Assuming styles are similar to new-page
+import styles from '../styles/NewPage.module.css';
 import Head from 'next/head';
+import Image from 'next/image';
 
 const Contact = () => {
   const [showNewDesign, setShowNewDesign] = useState(false);
@@ -18,6 +19,16 @@ const Contact = () => {
       </Head>
 
       <main className={styles.main}>
+        <div style={{ display: 'flex', justifyContent: 'center', marginBottom: '20px' }}>
+          <Image
+            src="/doremon.png"
+            alt="Doremon"
+            width={200}
+            height={200}
+            style={{ objectFit: 'contain' }}
+          />
+        </div>
+
         <h1 className={styles.title}>
           Contact Page
         </h1>
