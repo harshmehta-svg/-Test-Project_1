@@ -1,1 +1,1 @@
-Compare the XML structure of the new project file with the existing one, and manually transfer necessary configurations and references to the new file, ensuring all XML is properly formatted.
+Use a version control system or a backup to restore or compare the project file, or use Visual Studio to create a new project file and then migrate the necessary components over.
