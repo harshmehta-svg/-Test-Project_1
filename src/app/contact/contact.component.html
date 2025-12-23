@@ -1,4 +1,24 @@
-<div class="contact-container">
-  <h1>Contact</h1>
-  <p>Get in touch with us!</p>
-</div>
+<mat-card>
+  <mat-card-header>
+    <mat-card-title>Contact Us</mat-card-title>
+  </mat-card-header>
+  <mat-card-content>
+    <form class="contact-form">
+      <mat-form-field appearance="outline">
+        <mat-label>Name</mat-label>
+        <input matInput placeholder="Your Name" required>
+      </mat-form-field>
+      <mat-form-field appearance="outline">
+        <mat-label>Email</mat-label>
+        <input matInput placeholder="Your Email" type="email" required>
+      </mat-form-field>
+      <mat-form-field appearance="outline">
+        <mat-label>Message</mat-label>
+        <textarea matInput placeholder="Your Message" required></textarea>
+      </mat-form-field>
+    </form>
+  </mat-card-content>
+  <mat-card-actions>
+    <button mat-raised-button color="primary">Submit</button>
+  </mat-card-actions>
+</mat-card>
