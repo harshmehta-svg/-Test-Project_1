@@ -9,7 +9,7 @@ import { Subscription } from 'rxjs';
 })
 export class NewPageComponent implements OnInit, OnDestroy {
 
-  pageTitle: string = 'Contact Us';
+  pageTitle: string = 'Welcome to about-contact';
   contactInfo = {
     phone: '123-456-7890',
     email: 'contact@example.com',
