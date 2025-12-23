@@ -10,14 +10,22 @@ import { Subscription } from 'rxjs';
 })
 export class NewPageComponent implements OnInit, OnDestroy {
 
-  pageTitle: string = 'New Page';
+  pageTitle: string = 'About Us';
   message: string = '';
   private routeSubscription: Subscription | undefined;
+  companyName: string = 'Acme Corp';
+  missionStatement: string = 'To provide innovative solutions and exceptional service to our customers.';
+  teamMembers: { name: string, title: string }[] = [
+    { name: 'John Doe', title: 'CEO' },
+    { name: 'Jane Smith', title: 'CTO' },
+    { name: 'Peter Jones', title: 'Marketing Director' }
+  ];
+  contactEmail: string = 'info@example.com';
+  contactPhone: string = '555-123-4567';
 
   constructor(private route: ActivatedRoute, private router: Router) { }
 
   ngOnInit(): void {
-    // Example: Retrieve data from route parameters (if any)
     this.routeSubscription = this.route.queryParams.subscribe(params => {
       if (params['message']) {
         this.message = params['message'];
@@ -26,18 +34,15 @@ export class NewPageComponent implements OnInit, OnDestroy {
   }
 
   ngOnDestroy(): void {
-    // Unsubscribe to prevent memory leaks
     if (this.routeSubscription) {
       this.routeSubscription.unsubscribe();
     }
   }
 
-  // Example: Navigate back to the previous page
   goBack(): void {
-    this.router.navigate(['/']); // Navigate to the root route
+    this.router.navigate(['/']);
   }
 
-  // Example: Perform an action and display a message
   performAction(): void {
     this.message = 'Action performed successfully!';
   }
