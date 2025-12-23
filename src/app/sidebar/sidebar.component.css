@@ -106,3 +106,25 @@
 .content.collapsed {
   margin-left: 60px; /* Collapsed sidebar width */
 }
+
+.sidebar .new-button {
+  display: block; /* Make buttons full width */
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 10px;
+  border: none;
+  background-color: #4CAF50; /* Green button background */
+  color: #fff;
+  text-align: left;
+  cursor: pointer;
+  transition: 0.3s;
+  border-radius: 5px;
+}
+
+.sidebar .new-button:hover {
+  background-color: #45a049; /* Darker green on hover */
+}
+
+.sidebar .new-button:active {
+  background-color: #3e8e41; /* Even darker green on active */
+}
