@@ -1,1 +1,1 @@
-Compare the XML structure of the new project file with the existing one, and manually transfer necessary configurations and references to the new file, ensuring all XML is properly formatted.
+Open the project in Visual Studio, then close it, and save changes if prompted. Sometimes, Visual Studio can automatically correct minor issues with the project file.
