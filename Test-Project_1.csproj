@@ -1,1 +1,1 @@
-Verify that the file starts with a correct XML declaration (e.g., <?xml version="1.0" encoding="utf-8"?>) followed by the <Project> root element.
+Open the project in Visual Studio, then close it, and save changes if prompted. Sometimes, Visual Studio can automatically correct minor issues with the project file.
