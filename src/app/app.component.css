@@ -1,5 +1,5 @@
 .app-container {
-  display: flex;
+  display: block;
   height: 100vh;
 }
 
@@ -7,4 +7,5 @@
   flex: 1;
   padding: 20px;
   overflow-y: auto;
+  width: 100%;
 }

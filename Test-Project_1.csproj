@@ -1,1 +1,1 @@
-Open the project in Visual Studio, then close it, and save changes if prompted. Sometimes, Visual Studio can automatically correct minor issues with the project file.
+Ensure the file starts with a valid XML declaration and that all tags are properly closed. Check for any characters before the XML declaration.
